@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AI Image Lab | Jayshri Gautam</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>AI Image Lab</h1>
+<p>Created by <b>Jayshri Gautam</b></p>
+</header>
+
+<div class="box">
+
+<input id="prompt" placeholder="Describe image (anime city, forest, robot)">
+
+<button onclick="generate()">Generate Image</button>
+
+<br><br>
+
+<input type="file" id="upload">
+
+</div>
+
+<div class="image-area">
+
+<h3>Generated Image</h3>
+
+<img id="result">
+
+</div>
+
+<button onclick="download()">Download Image</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
